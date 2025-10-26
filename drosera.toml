@@ -1,0 +1,26 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com"
+drosera_rpc = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps]
+
+[traps.forgotten_artifact]
+# Path to your trap's compiled JSON file
+path = "out/ForgottenArtifactTrap.sol/ForgottenArtifactTrap.json"
+
+# CORRECTED ADDRESS: Using 0x3000caFbC63E5327a7C68dB16F097cf0c185010d
+response_contract = "0x3000caFbC63E5327a7C68dB16F097cf0c185010d"
+
+# CORRECTED SIGNATURE: Includes five parameters (3 addresses, 2 bytes)
+response_function = "respondToIdentityChange(address,address,address,bytes,bytes)"
+
+# Configuration settings (standard for a good trap)
+cooldown_period_blocks = 5
+min_number_of_operators = 1
+max_number_of_operators = 3
+block_sample_size = 5
+private_trap = true
+whitelist = ["0x6608eA3FB1EEC08D1a634d7Ed3f9250737EaBbfB"]
+
+
